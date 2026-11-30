@@ -1,0 +1,70 @@
+# Replace YOUR-GITHUB-USERNAME/YOUR-REPO-NAME with the real GitHub repository
+backend:
+  name: github
+  repo: YOUR-GITHUB-USERNAME/YOUR-REPO-NAME
+  branch: main
+media_folder: images/uploads
+public_folder: /images/uploads
+locale: en
+collections:
+  - name: site
+    label: Website content
+    files:
+      - label: Notices (scrolling bar)
+        name: notices
+        file: content/notices.json
+        fields:
+          - label: Notices
+            name: items
+            widget: list
+            summary: '{{fields.text}}'
+            fields:
+              - {label: Notice text, name: text, widget: string}
+      - label: Upcoming events
+        name: events
+        file: content/events.json
+        fields:
+          - label: Events
+            name: items
+            widget: list
+            summary: '{{fields.day}} {{fields.month}} - {{fields.title}}'
+            fields:
+              - {label: Day (e.g. 05), name: day, widget: string}
+              - {label: Month (e.g. DEC), name: month, widget: string}
+              - {label: Event title, name: title, widget: string}
+              - {label: Details (time, place), name: detail, widget: string}
+      - label: Parent testimonials
+        name: testimonials
+        file: content/testimonials.json
+        fields:
+          - label: Testimonials
+            name: items
+            widget: list
+            summary: '{{fields.name}}'
+            fields:
+              - {label: What they said, name: quote, widget: text}
+              - {label: Name and relation, name: name, widget: string}
+      - label: Toppers
+        name: toppers
+        file: content/toppers.json
+        fields:
+          - label: Toppers
+            name: items
+            widget: list
+            summary: '{{fields.name}} - {{fields.marks}}'
+            fields:
+              - {label: Student name, name: name, widget: string}
+              - {label: Class and stream, name: detail, widget: string}
+              - {label: Marks, name: marks, widget: string}
+              - {label: Photo (optional), name: photo, widget: image, required: false}
+      - label: Photo gallery
+        name: gallery
+        file: content/gallery.json
+        fields:
+          - label: Photos
+            name: items
+            widget: list
+            summary: '{{fields.title}}'
+            fields:
+              - {label: Caption, name: title, widget: string}
+              - {label: Photo, name: image, widget: image, required: false}

@@ -1,0 +1,24 @@
+{
+  "items": [
+    {
+      "name": "Aarav Singh",
+      "detail": "Grade 12 Science",
+      "marks": "97.2%"
+    },
+    {
+      "name": "Riya Kapoor",
+      "detail": "Grade 12 Commerce",
+      "marks": "96.4%"
+    },
+    {
+      "name": "Mohit Verma",
+      "detail": "Grade 10",
+      "marks": "98.0%"
+    },
+    {
+      "name": "Naina Joshi",
+      "detail": "Grade 10",
+      "marks": "96.8%"
+    }
+  ]
+}

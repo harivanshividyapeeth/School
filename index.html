@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunrise Public School | CBSE School | Admissions Open 2027-28</title>
+<meta name="description" content="Sunrise Public School - CBSE affiliated, Nursery to Grade 12. Admissions open for 2027-28.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* ===== EDIT COLOURS HERE ===== */
+:root{--main:#6b1d2a;--dark:#3d0f18;--gold:#c8963e;--grey:#f4f5f7;--text:#262a33;--white:#fff;--serif:'Playfair Display',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:'Source Sans 3',system-ui,sans-serif;color:var(--text);line-height:1.65;font-size:17px}
+a{color:inherit}ul{list-style:none}
+.wrap{max-width:1140px;margin:auto;padding:0 20px}
+section{padding:72px 0}
+.bg{background:var(--grey)}
+h2{font-family:var(--serif);font-size:clamp(1.7rem,4vw,2.4rem);color:var(--main);line-height:1.2;margin-bottom:10px}
+.lead{max-width:620px;color:#566;margin-bottom:34px}
+.center{text-align:center}.center .lead{margin-inline:auto}
+.btn{display:inline-block;padding:13px 28px;border-radius:4px;font:700 1rem 'Source Sans 3',sans-serif;text-decoration:none;background:var(--gold);color:var(--dark);border:2px solid var(--gold);cursor:pointer;transition:.2s}
+.btn:hover{background:var(--white);border-color:var(--white)}
+.btn.line{background:transparent;color:var(--white);border-color:rgba(255,255,255,.7)}
+.btn.line:hover{background:var(--white);color:var(--main)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+
+/* top bar + nav */
+.top{background:var(--dark);color:#ecd9dc;font-size:.88rem}
+.top .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 20px;padding-block:7px}
+header{background:var(--white);position:sticky;top:0;z-index:50;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;padding-block:10px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--main)}
+.crest{width:48px;height:48px;border-radius:50%;background:var(--main);color:var(--gold);display:grid;place-items:center;font:700 1.5rem var(--serif);border:3px solid var(--gold)}
+.logo strong{font:700 1.2rem/1.1 var(--serif);display:block}
+.logo small{font-size:.78rem;color:#777}
+nav ul{display:flex;gap:6px;align-items:center}
+nav a{display:block;padding:8px 12px;text-decoration:none;font-weight:600;font-size:.97rem;border-radius:4px}
+nav a:hover{color:var(--main);background:var(--grey)}
+nav .cta{background:var(--main);color:var(--white)}
+nav .cta:hover{background:var(--dark);color:var(--white)}
+.burger{display:none;background:none;border:0;font-size:1.8rem;color:var(--main);cursor:pointer}
+
+/* ticker */
+.ticker{background:var(--gold);color:var(--dark);font-weight:700;display:flex;overflow:hidden;font-size:.95rem}
+.ticker b{background:var(--dark);color:var(--gold);padding:8px 16px;white-space:nowrap;z-index:1}
+.ticker div{white-space:nowrap;padding:8px 0;animation:mq 38s linear infinite}
+.ticker:hover div{animation-play-state:paused}
+@keyframes mq{from{transform:translateX(100vw)}to{transform:translateX(-100%)}}
+
+/* hero slider */
+.slider{position:relative;height:min(78vh,560px);min-height:420px;overflow:hidden;background:var(--dark)}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity .9s;display:flex;align-items:center;color:var(--white);background-size:cover;background-position:center}
+.slide.on{opacity:1;z-index:1}
+.slide::before{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(61,15,24,.92) 25%,rgba(61,15,24,.35))}
+.slide .wrap{position:relative}
+.slide h1,.slide h3{font-family:var(--serif);font-size:clamp(2rem,5.5vw,3.6rem);line-height:1.15;max-width:700px}
+.slide p{max-width:540px;margin:16px 0 26px;font-size:1.1rem;opacity:.92}
+.s1{background-image:url('slide1.jpg');background-color:#6b1d2a}
+.s2{background-image:url('slide2.jpg');background-color:#2c3e5a}
+.s3{background-image:url('slide3.jpg');background-color:#2f5a45}
+.arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:5;background:rgba(0,0,0,.35);color:#fff;border:0;width:46px;height:46px;border-radius:50%;font-size:1.4rem;cursor:pointer}
+.arrow:hover{background:var(--gold);color:var(--dark)}
+.prev{left:14px}.next{right:14px}
+.dots{position:absolute;bottom:18px;left:0;right:0;display:flex;justify-content:center;gap:10px;z-index:5}
+.dots button{width:12px;height:12px;border-radius:50%;border:2px solid #fff;background:transparent;cursor:pointer}
+.dots button.on{background:var(--gold);border-color:var(--gold)}
+
+/* quick links */
+.quick{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));margin-top:-44px;position:relative;z-index:6;box-shadow:0 8px 30px rgba(0,0,0,.15)}
+.quick a{background:var(--white);padding:22px 14px;text-align:center;text-decoration:none;font-weight:700;color:var(--main);border-right:1px solid #eee;transition:.2s}
+.quick a:hover{background:var(--main);color:var(--white)}
+.quick span{display:block;font-size:1.7rem}
+
+/* about */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.img{min-height:340px;border-radius:6px;background:var(--main) url('about.jpg') center/cover;position:relative;display:grid;place-items:center;color:var(--gold);text-align:center}
+.img i{position:absolute;right:-14px;bottom:-14px;background:var(--gold);color:var(--dark);padding:14px 20px;font:700 1.1rem var(--serif);font-style:normal;border-radius:4px}
+.checks li{padding-left:28px;position:relative;margin:8px 0}
+.checks li::before{content:"\2713";position:absolute;left:0;color:var(--gold);font-weight:800}
+
+/* content from admin panel (content/*.json) */
+const esc=x=>String(x==null?'':x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const img=u=>u?"url('"+encodeURI(u).replace(/'/g,'%27')+"')":'';
+const load=(f,fn)=>fetch('content/'+f+'.json').then(r=>r.ok?r.json():Promise.reject()).then(d=>{if(d.items&&d.items.length)fn(d.items)}).catch(()=>{});
+load('notices',a=>tk.innerHTML=a.map(n=>esc(n.text)).join(' &nbsp;&#9670;&nbsp; '));
+load('events',a=>ev.innerHTML=a.map(e=>'<div class="event"><div class="date"><b>'+esc(e.day)+'</b>'+esc(e.month)+'</div><div><b>'+esc(e.title)+'</b><br>'+esc(e.detail)+'</div></div>').join(''));
+load('testimonials',a=>{ts.innerHTML=a.map((t,k)=>'<div class="t'+(k?'':' on')+'"><p>"'+esc(t.quote)+'"</p><b>'+esc(t.name)+'</b></div>').join('');ti=0});
+load('toppers',a=>tp.innerHTML=a.map(t=>'<div class="topper"><div class="av" style="background-image:'+img(t.photo)+'">'+(t.photo?'':esc(String(t.name||'').split(' ').map(w=>w[0]).join('').slice(0,2)))+'</div><b>'+esc(t.name)+'</b>'+esc(t.detail)+'<br>'+esc(t.marks)+'</div>').join(''));
+load('gallery',a=>gl.innerHTML=a.map(g=>'<button style="background-image:'+img(g.image)+'">'+esc(g.title)+'</button>').join(''));
+
+/* counters */
+.count{background:var(--main);color:var(--white);padding:52px 0}
+.count .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px;text-align:center}
+.count strong{display:block;font:700 2.8rem var(--serif);color:var(--gold)}
+
+/* tabs */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.tabs button{padding:11px 22px;border:2px solid var(--main);background:var(--white);color:var(--main);font:700 1rem 'Source Sans 3',sans-serif;border-radius:4px;cursor:pointer}
+.tabs button.on{background:var(--main);color:var(--white)}
+.panel{display:none;background:var(--white);padding:28px;border-left:5px solid var(--gold);box-shadow:0 2px 14px rgba(0,0,0,.07)}
+.panel.on{display:block}
+.panel h3{font-family:var(--serif);color:var(--main);margin-bottom:8px}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.card{background:var(--white);padding:28px 24px;border-top:4px solid var(--gold);box-shadow:0 2px 14px rgba(0,0,0,.07)}
+.card .ic{font-size:2rem}
+.card h3{font-family:var(--serif);color:var(--main);margin:8px 0 4px;font-size:1.2rem}
+
+/* events + toppers */
+.event{display:flex;gap:16px;background:var(--white);padding:16px;margin-bottom:14px;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.date{min-width:64px;text-align:center;background:var(--main);color:var(--white);padding:8px;font-weight:700;line-height:1.2}
+.date b{display:block;font:700 1.7rem var(--serif);color:var(--gold)}
+.topper{text-align:center}
+.topper .av{background-size:cover;background-position:center;width:96px;height:96px;border-radius:50%;margin:0 auto 10px;background:var(--main);color:var(--gold);display:grid;place-items:center;font:700 2rem var(--serif);border:4px solid var(--gold)}
+.topper b{display:block;color:var(--main)}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px}
+.gallery button{aspect-ratio:4/3;border:0;border-radius:4px;background:var(--main) center/cover;color:#fff;font:600 1rem 'Source Sans 3',sans-serif;cursor:zoom-in;transition:.2s}
+.gallery button:hover{transform:scale(1.03)}
+.gallery button:nth-child(3n+2){background-color:#2c3e5a}.gallery button:nth-child(3n){background-color:#2f5a45}
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;place-items:center;z-index:100;padding:20px}
+.lb.on{display:grid}
+.lb div{width:min(900px,100%);aspect-ratio:16/10;background:var(--main) center/cover;color:#fff;display:grid;place-items:center;font-size:1.4rem;border-radius:6px}
+.lb button{position:absolute;top:16px;right:20px;font-size:2.2rem;background:none;border:0;color:#fff;cursor:pointer}
+
+/* testimonials */
+.testi{max-width:760px;margin:auto;text-align:center;position:relative;min-height:190px}
+.t{position:absolute;inset:0;opacity:0;transition:opacity .6s;pointer-events:none}
+.t.on{opacity:1;pointer-events:auto}
+.t p{font:italic 1.25rem/1.6 var(--serif);color:var(--text)}
+.t b{display:block;margin-top:14px;color:var(--main)}
+
+/* steps + faq */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;counter-reset:s}
+.steps div{background:var(--white);padding:24px;text-align:center;counter-increment:s;box-shadow:0 2px 12px rgba(0,0,0,.07)}
+.steps div::before{content:counter(s);display:grid;place-items:center;width:44px;height:44px;margin:0 auto 10px;border-radius:50%;background:var(--main);color:var(--gold);font:700 1.3rem var(--serif)}
+details{background:var(--white);margin-bottom:10px;border:1px solid #e3e3e8;border-radius:4px}
+summary{padding:15px 18px;font-weight:700;cursor:pointer;color:var(--main)}
+details p{padding:0 18px 16px}
+
+/* form + contact */
+.enq{background:var(--dark);color:var(--white)}
+.enq h2{color:var(--white)}.enq .lead{color:#dcc}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+form{display:grid;gap:12px}
+input,select,textarea{width:100%;padding:13px;border:0;border-radius:4px;font:inherit;background:var(--white);color:var(--text)}
+iframe{width:100%;height:100%;min-height:260px;border:0;border-radius:6px;background:#ddd}
+footer{background:#1e0a0f;color:#cdb;padding:56px 0 0;font-size:.95rem}
+footer .grid{grid-template-columns:2fr 1fr 1fr 1.4fr;gap:32px}
+footer h4{font-family:var(--serif);color:var(--gold);margin-bottom:12px;font-size:1.1rem}
+footer li{margin:6px 0}footer a{text-decoration:none}footer a:hover{color:var(--gold)}
+.copy{border-top:1px solid #3a2a2e;margin-top:36px;padding:18px 0;text-align:center;font-size:.85rem}
+.wa,.up{position:fixed;right:16px;z-index:40;border-radius:50px;font-weight:700;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.wa{bottom:16px;background:#25d366;color:#fff;padding:12px 20px}
+.up{bottom:76px;width:46px;height:46px;background:var(--gold);color:var(--dark);display:grid;place-items:center;font-size:1.3rem}
+
+@media(max-width:900px){
+ .two,.row{grid-template-columns:1fr}footer .grid{grid-template-columns:1fr 1fr}
+ .burger{display:block}
+ nav ul{display:none;position:absolute;left:0;right:0;top:100%;background:var(--white);flex-direction:column;align-items:stretch;padding:10px 20px 16px;box-shadow:0 8px 14px rgba(0,0,0,.1)}
+ nav ul.open{display:flex}
+ .img i{right:8px}
+}
+@media(max-width:560px){footer .grid{grid-template-columns:1fr}.top .wrap{justify-content:center}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="top"><div class="wrap">
+  <span>Call: +91 00000 00000 &nbsp;|&nbsp; info@sunriseschool.edu.in</span>
+  <span>CBSE Affiliation No. 0000000 &nbsp;|&nbsp; Parent Login &nbsp;|&nbsp; Staff Login</span>
+</div></div>
+
+<header><div class="wrap">
+  <a class="logo" href="#home"><span class="crest">S</span><span><strong>Sunrise Public School</strong><small>Nursery to Grade 12 &middot; Since 1998</small></span></a>
+  <nav aria-label="Main">
+    <button class="burger" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+    <ul id="menu">
+      <li><a href="#about">About</a></li><li><a href="#academics">Academics</a></li>
+      <li><a href="#campus">Campus Life</a></li><li><a href="#events">Events</a></li>
+      <li><a href="#gallery">Gallery</a></li><li><a href="#admissions">Admissions</a></li>
+      <li><a href="#contact">Contact</a></li><li><a class="cta" href="#enquiry">Apply Now</a></li>
+    </ul>
+  </nav>
+</div></header>
+
+<div class="ticker"><b>LATEST</b><div id="tk">Admissions open for 2027-28 &nbsp;&#9670;&nbsp; Half-yearly exam date sheet is out &nbsp;&#9670;&nbsp; Parent-Teacher Meeting on 12 December &nbsp;&#9670;&nbsp; Winter break from 25 December to 5 January &nbsp;&#9670;&nbsp; Annual Day registrations are open</div></div>
+
+<main id="home">
+<div class="slider" aria-roledescription="carousel">
+  <div class="slide s1 on"><div class="wrap">
+    <h1>Where curious minds grow into confident leaders</h1>
+    <p>A CBSE school with caring teachers, modern classrooms and a strong focus on character.</p>
+    <a class="btn" href="#enquiry">Apply for 2027-28</a> <a class="btn line" href="#contact">Book a campus visit</a>
+  </div></div>
+  <div class="slide s2"><div class="wrap">
+    <h3>98% board results, three years running</h3>
+    <p>Our students consistently score above the national average and secure seats in top colleges.</p>
+    <a class="btn" href="#results">See our achievers</a>
+  </div></div>
+  <div class="slide s3"><div class="wrap">
+    <h3>Beyond textbooks: sports, arts and robotics</h3>
+    <p>Over 25 clubs and activities help every child discover what they love.</p>
+    <a class="btn" href="#campus">Explore campus life</a>
+  </div></div>
+  <button class="arrow prev" aria-label="Previous slide">&#10094;</button>
+  <button class="arrow next" aria-label="Next slide">&#10095;</button>
+  <div class="dots"></div>
+</div>
+
+<div class="wrap quick">
+  <a href="#enquiry"><span>&#128221;</span>Apply Online</a>
+  <a href="#admissions"><span>&#128181;</span>Fee Structure</a>
+  <a href="#events"><span>&#128197;</span>Academic Calendar</a>
+  <a href="#results"><span>&#127942;</span>Results</a>
+  <a href="#contact"><span>&#128205;</span>Visit Us</a>
+</div>
+
+<section id="about"><div class="wrap two">
+  <div class="img">Add school photo (about.jpg)<i>25+ years of trust</i></div>
+  <div>
+    <h2>A school that puts every child first</h2>
+    <p>Sunrise Public School was founded in 1998 with one belief: every child can excel when given the right guidance. Today, over 1,200 students learn here in small classes, guided by experienced and caring teachers.</p>
+    <ul class="checks" style="margin:16px 0 22px">
+      <li>CBSE curriculum with activity-based learning</li>
+      <li>Student-teacher ratio of 20:1</li>
+      <li>Safe, green campus with CCTV and trained staff</li>
+      <li>Regular parent communication through the school app</li>
+    </ul>
+    <a class="btn" style="background:var(--main);color:#fff;border-color:var(--main)" href="#principal">Read the principal's message</a>
+  </div>
+</div></section>
+
+<div class="count"><div class="wrap">
+  <div><strong data-n="1200">0</strong>Students</div>
+  <div><strong data-n="60">0</strong>Expert teachers</div>
+  <div><strong data-n="25">0</strong>Years of excellence</div>
+  <div><strong data-n="98">0</strong>% board results</div>
+</div></div>
+
+<section id="academics" class="bg"><div class="wrap">
+  <h2>Academics</h2><p class="lead">A balanced curriculum designed for every stage of your child's journey.</p>
+  <div class="tabs" role="tablist">
+    <button class="on" data-t="0" role="tab">Pre-Primary</button><button data-t="1" role="tab">Primary</button>
+    <button data-t="2" role="tab">Middle School</button><button data-t="3" role="tab">Senior Secondary</button>
+  </div>
+  <div class="panel on"><h3>Pre-Primary (Nursery to UKG)</h3><p>Play-based learning builds language, numbers and social skills. Colourful classrooms, storytelling, music and outdoor play make the first years joyful.</p></div>
+  <div class="panel"><h3>Primary (Grades 1 to 5)</h3><p>Strong foundations in English, Maths and EVS with hands-on projects, reading programmes and weekly activity periods.</p></div>
+  <div class="panel"><h3>Middle School (Grades 6 to 8)</h3><p>Concept-based teaching in Science and Social Science, computer labs, Olympiad coaching and leadership programmes.</p></div>
+  <div class="panel"><h3>Senior Secondary (Grades 9 to 12)</h3><p>Science, Commerce and Humanities streams with board exam mentoring, career counselling and scholarship guidance.</p></div>
+</div></section>
+
+<section id="campus"><div class="wrap center">
+  <h2>Campus life and facilities</h2><p class="lead">Everything your child needs to learn, play and grow safely.</p>
+  <div class="grid" style="text-align:left">
+    <div class="card"><span class="ic">&#128187;</span><h3>Smart classrooms</h3><p>Digital boards and interactive content in every class.</p></div>
+    <div class="card"><span class="ic">&#128300;</span><h3>Science and computer labs</h3><p>Practical learning with well-equipped labs.</p></div>
+    <div class="card"><span class="ic">&#128218;</span><h3>Library</h3><p>10,000+ books, magazines and a quiet reading room.</p></div>
+    <div class="card"><span class="ic">&#9917;</span><h3>Sports complex</h3><p>Football, cricket, basketball, athletics and indoor games.</p></div>
+    <div class="card"><span class="ic">&#128652;</span><h3>Safe transport</h3><p>GPS-tracked buses with attendants on every route.</p></div>
+    <div class="card"><span class="ic">&#127912;</span><h3>Arts and music</h3><p>Dance, music, painting and drama studios.</p></div>
+  </div>
+</div></section>
+
+<section id="principal" class="bg"><div class="wrap two">
+  <div class="img" style="background-image:url('principal.jpg')">Add principal photo (principal.jpg)</div>
+  <div>
+    <h2>From the principal's desk</h2>
+    <p>"Education is not about filling a bucket, but lighting a fire. At Sunrise, we nurture curiosity, kindness and courage in every child. We work hand in hand with parents so that each student leaves us ready for the world."</p>
+    <p style="margin-top:14px"><b>Dr. A. K. Sharma</b><br>Principal, M.Ed., Ph.D.</p>
+  </div>
+</div></section>
+
+<section id="results"><div class="wrap center">
+  <h2>Our proud achievers</h2><p class="lead">Board exam toppers, Class of 2026.</p>
+  <div class="grid" id="tp">
+    <div class="topper"><div class="av">AS</div><b>Aarav Singh</b>Grade 12 Science<br>97.2%</div>
+    <div class="topper"><div class="av">RK</div><b>Riya Kapoor</b>Grade 12 Commerce<br>96.4%</div>
+    <div class="topper"><div class="av">MV</div><b>Mohit Verma</b>Grade 10<br>98.0%</div>
+    <div class="topper"><div class="av">NJ</div><b>Naina Joshi</b>Grade 10<br>96.8%</div>
+  </div>
+</div></section>
+
+<section id="events" class="bg"><div class="wrap two" style="align-items:start">
+  <div>
+    <h2>Upcoming events</h2><p class="lead">Mark your calendar.</p><div id="ev">
+    <div class="event"><div class="date"><b>05</b>DEC</div><div><b>Half-yearly examinations begin</b><br>Grades 1 to 12, 9:00 AM</div></div>
+    <div class="event"><div class="date"><b>12</b>DEC</div><div><b>Parent-Teacher Meeting</b><br>Collect progress reports</div></div>
+    <div class="event"><div class="date"><b>15</b>JAN</div><div><b>Annual Day celebration</b><br>School auditorium, 5:00 PM</div></div>
+    <div class="event"><div class="date"><b>26</b>JAN</div><div><b>Republic Day</b><br>Flag hoisting and cultural programme</div></div></div>
+  </div>
+  <div>
+    <h2>What parents say</h2><p class="lead">Words from our school family.</p>
+    <div class="testi" id="ts">
+      <div class="t on"><p>"My son has grown so much in confidence. The teachers truly know every child by name."</p><b>Mrs. Sunita Gupta, Parent of Grade 6</b></div>
+      <div class="t"><p>"Excellent academics along with sports and arts. The school app keeps us updated every day."</p><b>Mr. Rahul Mehta, Parent of Grade 3</b></div>
+      <div class="t"><p>"Sunrise gave me the guidance and the platform to reach my dream college."</p><b>Ananya R., Alumna, Class of 2024</b></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="gallery"><div class="wrap center">
+  <h2>Photo gallery</h2><p class="lead">Moments from our campus. Click any photo to enlarge.</p>
+  <!-- Add photos: style="background-image:url('g1.jpg')" on each button -->
+  <div class="gallery" id="gl">
+    <button>Annual Day</button><button>Sports Day</button><button>Science Exhibition</button>
+    <button>Classroom Learning</button><button>Independence Day</button><button>Art Festival</button>
+  </div>
+</div></section>
+
+<section id="admissions" class="bg"><div class="wrap">
+  <div class="center"><h2>Admission process</h2><p class="lead">Simple, transparent and quick.</p></div>
+  <div class="steps">
+    <div><b>Submit enquiry</b><br>Fill the online form below.</div>
+    <div><b>Campus visit</b><br>Meet our team and tour the school.</div>
+    <div><b>Interaction</b><br>A friendly session with the child.</div>
+    <div><b>Confirm seat</b><br>Submit documents and pay fees.</div>
+  </div>
+  <h2 style="margin-top:50px">Frequently asked questions</h2>
+  <details><summary>What is the age criteria for Nursery?</summary><p>Children who are 3 years old by 31 March of the admission year are eligible for Nursery.</p></details>
+  <details><summary>Which documents are required?</summary><p>Birth certificate, Aadhaar card, previous report card, transfer certificate (for Grade 2 onwards) and passport-size photographs.</p></details>
+  <details><summary>Is school transport available?</summary><p>Yes, GPS-enabled buses cover all major areas of the city. Route and fee details are shared at the time of admission.</p></details>
+  <details><summary>Are scholarships available?</summary><p>Merit and sibling scholarships are available. Please contact the school office for details.</p></details>
+</div></section>
+
+<section id="enquiry" class="enq"><div class="wrap two">
+  <div>
+    <h2>Apply for admission 2027-28</h2>
+    <p class="lead">Fill in the form and our admissions team will call you within 24 hours. Limited seats available.</p>
+    <p>&#10003; No registration fee for online enquiry<br>&#10003; Free campus tour<br>&#10003; Scholarships for deserving students</p>
+  </div>
+  <!-- Replace XXXXXXXX with your Formspree form ID: https://formspree.io -->
+  <form action="https://formspree.io/f/XXXXXXXX" method="POST">
+    <div class="row"><input name="student" placeholder="Student's name" aria-label="Student's name" required>
+    <select name="grade" aria-label="Class applying for" required><option value="">Class applying for</option><option>Nursery to UKG</option><option>Grades 1 to 5</option><option>Grades 6 to 8</option><option>Grades 9 to 12</option></select></div>
+    <div class="row"><input name="parent" placeholder="Parent's name" aria-label="Parent's name" required>
+    <input name="mobile" type="tel" pattern="[0-9]{10}" placeholder="Mobile number" aria-label="Mobile number" required></div>
+    <input name="email" type="email" placeholder="Email address" aria-label="Email address">
+    <textarea name="message" rows="3" placeholder="Any questions?" aria-label="Message"></textarea>
+    <button class="btn" type="submit">Submit enquiry</button>
+  </form>
+</div></section>
+
+<section id="contact"><div class="wrap two">
+  <div>
+    <h2>Visit our campus</h2>
+    <p class="lead" style="margin-bottom:16px">We would love to show you around.</p>
+    <p><b>Address:</b> Main Road, City Name, State - 000000</p>
+    <p><b>Phone:</b> <a href="tel:+910000000000">+91 00000 00000</a></p>
+    <p><b>Email:</b> <a href="mailto:info@sunriseschool.edu.in">info@sunriseschool.edu.in</a></p>
+    <p><b>Office hours:</b> Mon to Sat, 8:00 AM to 2:00 PM</p>
+  </div>
+  <!-- Google Maps > Share > Embed a map: paste the link in src -->
+  <iframe title="School location map" src="" loading="lazy"></iframe>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <div class="grid">
+    <div><h4>Sunrise Public School</h4><p>Nurturing curious minds and kind hearts since 1998. Affiliated to CBSE, New Delhi.</p></div>
+    <div><h4>Quick links</h4><ul><li><a href="#about">About us</a></li><li><a href="#academics">Academics</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#admissions">Admissions</a></li></ul></div>
+    <div><h4>Parents</h4><ul><li><a href="#">Parent login</a></li><li><a href="#">Fee payment</a></li><li><a href="#">Download circulars</a></li><li><a href="#">Mandatory disclosure</a></li></ul></div>
+    <div><h4>Follow us</h4><ul><li><a href="#">Facebook</a></li><li><a href="#">Instagram</a></li><li><a href="#">YouTube</a></li></ul></div>
+  </div>
+  <div class="copy">&copy; 2026 Sunrise Public School. All rights reserved.</div>
+</div></footer>
+
+<a class="up" href="#home" aria-label="Back to top">&uarr;</a>
+<a class="wa" href="https://wa.me/910000000000?text=Hello%2C%20I%20want%20to%20know%20about%20admissions" aria-label="Chat on WhatsApp">WhatsApp</a>
+<div class="lb" role="dialog" aria-label="Photo viewer"><button aria-label="Close">&times;</button><div></div></div>
+
+<script>
+/* mobile menu */
+const b=document.querySelector('.burger'),m=document.getElementById('menu');
+b.onclick=()=>{const o=m.classList.toggle('open');b.setAttribute('aria-expanded',o)};
+m.onclick=e=>{if(e.target.tagName==='A')m.classList.remove('open')};
+
+/* hero slider */
+const sl=[...document.querySelectorAll('.slide')],dt=document.querySelector('.dots');let i=0,tm;
+sl.forEach((_,k)=>{const d=document.createElement('button');d.setAttribute('aria-label','Slide '+(k+1));d.onclick=()=>go(k);dt.append(d)});
+function go(n){i=(n+sl.length)%sl.length;sl.forEach((s,k)=>s.classList.toggle('on',k===i));[...dt.children].forEach((d,k)=>d.classList.toggle('on',k===i));clearInterval(tm);tm=setInterval(()=>go(i+1),6000)}
+document.querySelector('.prev').onclick=()=>go(i-1);document.querySelector('.next').onclick=()=>go(i+1);go(0);
+
+/* tabs */
+const tb=document.querySelectorAll('.tabs button'),pn=document.querySelectorAll('.panel');
+tb.forEach(t=>t.onclick=()=>{tb.forEach((x,k)=>{x.classList.toggle('on',x===t);pn[k].classList.toggle('on',x===t)})});
+
+/* testimonials */
+let ti=0;
+setInterval(()=>{const q=document.querySelectorAll('.t');if(q.length<2)return;q[ti%q.length].classList.remove('on');ti=(ti+1)%q.length;q[ti].classList.add('on')},5000);
+
+/* gallery lightbox */
+const lb=document.querySelector('.lb'),lc=lb.querySelector('div');
+document.getElementById('gl').onclick=e=>{const g=e.target.closest('button');if(!g)return;lc.textContent=g.textContent;lc.style.backgroundImage=g.style.backgroundImage;lb.classList.add('on')};
+lb.onclick=e=>{if(e.target!==lc)lb.classList.remove('on')};
+document.onkeydown=e=>{if(e.key==='Escape')lb.classList.remove('on')};
+
+/* counters */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);
+ const n=+e.target.dataset.n;let c=0;const st=Math.max(1,Math.ceil(n/60));
+ const t=setInterval(()=>{c=Math.min(n,c+st);e.target.textContent=c.toLocaleString('en-IN')+(n>=1000?'+':'');if(c>=n)clearInterval(t)},25)}),{threshold:.5});
+document.querySelectorAll('[data-n]').forEach(x=>io.observe(x));
+</script>
+</body>
+</html>

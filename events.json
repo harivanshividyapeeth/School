@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "day": "05",
+      "month": "DEC",
+      "title": "Half-yearly examinations begin",
+      "detail": "Grades 1 to 12, 9:00 AM"
+    },
+    {
+      "day": "12",
+      "month": "DEC",
+      "title": "Parent-Teacher Meeting",
+      "detail": "Collect progress reports"
+    },
+    {
+      "day": "15",
+      "month": "JAN",
+      "title": "Annual Day celebration",
+      "detail": "School auditorium, 5:00 PM"
+    },
+    {
+      "day": "26",
+      "month": "JAN",
+      "title": "Republic Day",
+      "detail": "Flag hoisting and cultural programme"
+    }
+  ]
+}
