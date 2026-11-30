@@ -1,7 +1,7 @@
 # Replace YOUR-GITHUB-USERNAME/YOUR-REPO-NAME with the real GitHub repository
 backend:
   name: github
-  repo: YOUR-GITHUB-USERNAME/YOUR-REPO-NAME
+  repo: Royal Kids School Nayapara Pithora 
   branch: main
 media_folder: images/uploads
 public_folder: /images/uploads
